@@ -1,0 +1,555 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tirana — Quick Guide (opens from QR)</title>
+  <style>
+    :root{--bg:#f7f8fb;--card:#ffffff;--muted:#6b7280;--accent:#0ea5a4}
+    body{font-family:Inter,system-ui,Segoe UI,Arial; margin:0; background:var(--bg); color:#111}
+    header{background:linear-gradient(90deg,#0ea5a4, #06b6d4); color:white; padding:28px 18px}
+    header h1{margin:0;font-size:20px}
+    header p{margin:6px 0 0;opacity:.95}
+    .container{max-width:1100px;margin:20px auto;padding:0 16px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+    .card{background:var(--card);border-radius:12px;overflow:hidden;box-shadow:0 6px 18px rgba(11,15,30,0.06)}
+    .card img{width:100%;height:160px;object-fit:cover;display:block}
+    .card .body{padding:12px}
+    .card h3{margin:0 0 6px;font-size:16px}
+    .muted{color:var(--muted);font-size:13px}
+    nav.sections{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+    .chip{background:white;padding:8px 10px;border-radius:999px;cursor:pointer;border:1px solid rgba(16,24,40,.06);font-size:13px}
+    .chip.active{background:linear-gradient(90deg,#ebf8f7,white);border-color:rgba(14,165,164,.12)}
+    .topbar{display:flex;gap:12px;align-items:center}
+    .search{flex:1}
+    input[type=search]{width:100%;padding:10px;border-radius:10px;border:1px solid #e6e9ef}
+
+    .section-title{display:flex;align-items:center;justify-content:space-between;padding:6px 2px}
+    .small{font-size:12px;color:var(--muted)}
+    footer{padding:18px;text-align:center;color:var(--muted);font-size:13px}
+
+    /* responsive tweaks */
+    @media (max-width:520px){header h1{font-size:18px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div style="display:flex;align-items:center;gap:12px">
+        <div style="width:56px;height:56px;border-radius:12px;background:rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;font-weight:700">T</div>
+        <div>
+          <h1>Tirana Quick Guide</h1>
+          <p>Open from QR — Attractions, Malls, Restaurants, Bars, Cafés & Delivery (English)</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="topbar">
+      <div class="search">
+        <input id="search" type="search" placeholder="Search places, e.g. 'Skanderbeg', 'pizza', 'bar'" />
+      </div>
+      <div style="min-width:120px;text-align:right">
+        <small class="small">Distance from: <strong>Ristorante Piazza</strong></small>
+      </div>
+    </div>
+
+    <nav class="sections" aria-label="Sections">
+      <div class="chip active" data-section="attractions">Tourist Attractions</div>
+      <div class="chip" data-section="malls">Shopping Malls</div>
+      <div class="chip" data-section="restaurants">Restaurants</div>
+      <div class="chip" data-section="bars">Bars & Nightlife</div>
+      <div class="chip" data-section="cafes">Coffee Shops</div>
+      <div class="chip" data-section="delivery">Delivery</div>
+    </nav>
+
+    <!-- Attractions -->
+    <section id="attractions" class="list">
+      <div class="section-title"><h2>Tourist & Cultural Sites</h2><span class="small">Short info · distance from Piazza</span></div>
+      <div class="grid">
+        <!-- Each card: image from unsplash source, title, short desc, distance -->
+
+        <article class="card">
+          <img src="https://source.unsplash.com/800x600/?skanderbeg-square,tirana,albania" alt="Skanderbeg Square">
+          <div class="body">
+            <h3>Skanderbeg Square</h3>
+            <div class="muted">The heart of Tirana and its most iconic landmark with a large pedestrian zone.</div>
+            <div style="margin-top:8px;font-size:13px">Distance: ~200 m</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://source.unsplash.com/800x600/?mosque,tirana" alt="Et'hem Bey Mosque">
+          <div class="body">
+            <h3>Et'hem Bey Mosque</h3>
+            <div class="muted">A historical mosque next to the square, famous for rare frescoes.</div>
+            <div style="margin-top:8px;font-size:13px">Distance: ~200 m</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://source.unsplash.com/800x600/?clocktower,old" alt="Clock Tower">
+          <div class="body">
+            <h3>Clock Tower</h3>
+            <div class="muted">19th-century tower located next to Skanderbeg Square.</div>
+            <div style="margin-top:8px;font-size:13px">Distance: ~200 m</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://source.unsplash.com/800x600/?museum,history" alt="National History Museum">
+          <div class="body">
+            <h3>National History Museum</h3>
+            <div class="muted">Features the large mosaic 'The Albanians' on its façade.</div>
+            <div style="margin-top:8px;font-size:13px">Distance: ~200 m</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://source.unsplash.com/800x600/?bazaar,market" alt="New Bazaar">
+          <div class="body">
+            <h3>New Bazaar</h3>
+            <div class="muted">Renovated area with restaurants, cafes, and local markets.</div>
+            <div style="margin-top:8px;font-size:13px">Distance: ~400 m</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://source.unsplash.com/800x600/?lake,park" alt="Grand Park">
+          <div class="body">
+            <h3>Grand Park (Artificial Lake Park)</h3>
+            <div class="muted">Perfect for walking, jogging, or relaxing.</div>
+            <div style="margin-top:8px;font-size:13px">Distance: ~3 km</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://source.unsplash.com/800x600/?mountain,cablecar" alt="Mount Dajti">
+          <div class="body">
+            <h3>Mount Dajti / Dajti Ekspres</h3>
+            <div class="muted">Offers spectacular views over Tirana via cable car.</div>
+            <div style="margin-top:8px;font-size:13px">Distance: ~10 km (plus cable car)</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://source.unsplash.com/800x600/?pyramid,modern" alt="Pyramid of Tirana">
+          <div class="body">
+            <h3>Pyramid of Tirana</h3>
+            <div class="muted">Symbolic building, recently renovated for cultural events.</div>
+            <div style="margin-top:8px;font-size:13px">Distance: ~1 km</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://source.unsplash.com/800x600/?boulevard,trees" alt="Boulevard of Martyrs">
+          <div class="body">
+            <h3>Boulevard of Martyrs</h3>
+            <div class="muted">Lined with historical buildings and monuments.</div>
+            <div style="margin-top:8px;font-size:13px">Distance: Adjacent (~100 m)</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://source.unsplash.com/800x600/?bunker,museum" alt="Bunk'Art 1">
+          <div class="body">
+            <h3>Bunk'Art 1</h3>
+            <div class="muted">Museum inside a massive Cold War-era bunker.</div>
+            <div style="margin-top:8px;font-size:13px">Distance: ~3 km</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://source.unsplash.com/800x600/?museum,archives" alt="Bunk'Art 2">
+          <div class="body">
+            <h3>Bunk'Art 2</h3>
+            <div class="muted">Focuses on the history of the Albanian Secret Police.</div>
+            <div style="margin-top:8px;font-size:13px">Distance: ~500 m</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://source.unsplash.com/800x600/?art-gallery" alt="National Art Gallery">
+          <div class="body">
+            <h3>National Art Gallery</h3>
+            <div class="muted">Showcases classic and contemporary Albanian art.</div>
+            <div style="margin-top:8px;font-size:13px">Distance: ~300 m</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://source.unsplash.com/800x600/?square,plaza" alt="Mother Teresa Square">
+          <div class="body">
+            <h3>Mother Teresa Square</h3>
+            <div class="muted">Public space near the University of Tirana.</div>
+            <div style="margin-top:8px;font-size:13px">Distance: ~400 m</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://source.unsplash.com/800x600/?street,nightlife" alt="Blloku & Myslym Shyri">
+          <div class="body">
+            <h3>Myslym Shyri Street & Blloku Area</h3>
+            <div class="muted">Known for nightlife, cafes, and boutiques.</div>
+            <div style="margin-top:8px;font-size:13px">Distance: ~700 m</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://source.unsplash.com/800x600/?cathedral,church" alt="Resurrection Cathedral">
+          <div class="body">
+            <h3>Resurrection of Christ Orthodox Cathedral</h3>
+            <div class="muted">One of Albania's most beautiful modern churches.</div>
+            <div style="margin-top:8px;font-size:13px">Distance: ~300 m</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://source.unsplash.com/800x600/?museum,documents" alt="House of Leaves">
+          <div class="body">
+            <h3>House of Leaves Museum</h3>
+            <div class="muted">Dedicated to surveillance history under communism.</div>
+            <div style="margin-top:8px;font-size:13px">Distance: ~250 m</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://source.unsplash.com/800x600/?castle,ruins" alt="Tirana Castle">
+          <div class="body">
+            <h3>Tirana Castle</h3>
+            <div class="muted">Historic castle ruins in the city center.</div>
+            <div style="margin-top:8px;font-size:13px">Distance: ~300 m</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://source.unsplash.com/800x600/?park,green" alt="Rinia Park">
+          <div class="body">
+            <h3>Rinia Park</h3>
+            <div class="muted">Central park ideal for relaxing and people-watching.</div>
+            <div style="margin-top:8px;font-size:13px">Distance: ~200 m</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://source.unsplash.com/800x600/?mosque,grand" alt="Namazgja Mosque">
+          <div class="body">
+            <h3>Namazgja Mosque</h3>
+            <div class="muted">The new grand mosque of Tirana, one of the Balkans' largest.</div>
+            <div style="margin-top:8px;font-size:13px">Distance: ~800 m</div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Shopping Malls -->
+    <section id="malls" class="list" style="display:none;margin-top:16px">
+      <div class="section-title"><h2>Shopping Malls</h2><span class="small">Short info · distance from Piazza</span></div>
+      <div class="grid" style="margin-top:8px">
+
+        <article class="card">
+          <img src="https://source.unsplash.com/800x600/?shopping-mall,interior" alt="Toptani">
+          <div class="body">
+            <h3>Toptani Shopping Center</h3>
+            <div class="muted">City centre mall with shops, cafes and a cinema.</div>
+            <div style="margin-top:8px;font-size:13px">Distance: ~1 km (~10–15 min walk)</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://source.unsplash.com/800x600/?mall,large" alt="TEG">
+          <div class="body">
+            <h3>Tirana East Gate (TEG)</h3>
+            <div class="muted">The largest mall in Albania with 180 stores and Cineplexx.</div>
+            <div style="margin-top:8px;font-size:13px">Distance: ~4 km (~10–15 min by car)</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://source.unsplash.com/800x600/?outlet,shopping" alt="Citypark">
+          <div class="body">
+            <h3>Citypark Albania</h3>
+            <div class="muted">Large complex with supermarket, ice-rink, hotel and kids' entertainment.</div>
+            <div style="margin-top:8px;font-size:13px">Distance: ~12 km (~20–25 min by car)</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://source.unsplash.com/800x600/?shopping,storefronts" alt="QTU">
+          <div class="body">
+            <h3>QTU (Qendra Tregtare Univers)</h3>
+            <div class="muted">Large retail space with many shops and services.</div>
+            <div style="margin-top:8px;font-size:13px">Distance: ~3–4 km</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://source.unsplash.com/800x600/?shopping,center" alt="Ring Center">
+          <div class="body">
+            <h3>Tirana Ring Center</h3>
+            <div class="muted">Multi-level retail complex near the city.</div>
+            <div style="margin-top:8px;font-size:13px">Distance: ~3 km</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://source.unsplash.com/800x600/?concord,plaza" alt="Concord Center">
+          <div class="body">
+            <h3>Concord Center</h3>
+            <div class="muted">Shops, cafes and services in a modern complex.</div>
+            <div style="margin-top:8px;font-size:13px">Distance: ~3–4 km</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://source.unsplash.com/800x600/?outlet,store" alt="Casa Italia">
+          <div class="body">
+            <h3>Mega Outlet (Casa Italia)</h3>
+            <div class="muted">Outlet centre with many discounted brands.</div>
+            <div style="margin-top:8px;font-size:13px">Distance: ~3–4 km</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://source.unsplash.com/800x600/?shopping,center,modern" alt="Kristal Center">
+          <div class="body">
+            <h3>Kristal Center</h3>
+            <div class="muted">Mid-sized mall with about 40 shops.</div>
+            <div style="margin-top:8px;font-size:13px">Distance: ~3 km</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://source.unsplash.com/800x600/?mall,interior,shops" alt="Condor Center">
+          <div class="body">
+            <h3>Condor Center</h3>
+            <div class="muted">Retail space with a wide variety of stores.</div>
+            <div style="margin-top:8px;font-size:13px">Distance: ~3–4 km</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://source.unsplash.com/800x600/?gallery,shops" alt="Galeria ETC">
+          <div class="body">
+            <h3>Galeria ETC</h3>
+            <div class="muted">Compact shopping centre with ~70 shops.</div>
+            <div style="margin-top:8px;font-size:13px">Distance: ~3–4 km</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://source.unsplash.com/800x600/?department-store" alt="ABA Coin">
+          <div class="body">
+            <h3>ABA (Coin)</h3>
+            <div class="muted">Multi-floor shopping centre with local brands.</div>
+            <div style="margin-top:8px;font-size:13px">Distance: ~3 km</div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Restaurants -->
+    <section id="restaurants" class="list" style="display:none;margin-top:16px">
+      <div class="section-title"><h2>Restaurants</h2><span class="small">Grouped by cuisine · short info · distance</span></div>
+
+      <h3 style="margin-top:12px">Traditional Albanian</h3>
+      <div class="grid">
+        <article class="card"><img src="https://source.unsplash.com/800x600/?traditional-food,albania" alt="Oda"><div class="body"><h3>Oda</h3><div class="muted">Rustic atmosphere serving authentic Albanian dishes like fërgesë and tave kosi.</div><div style="margin-top:8px;font-size:13px">~600 m</div></div></article>
+        <article class="card"><img src="https://source.unsplash.com/800x600/?restaurant,albania" alt="Era"><div class="body"><h3>Era</h3><div class="muted">Popular spot for traditional Albanian and Mediterranean cuisine.</div><div style="margin-top:8px;font-size:13px">~1 km</div></div></article>
+        <article class="card"><img src="https://source.unsplash.com/800x600/?gourmet,albanian" alt="Mullixhiu"><div class="body"><h3>Mullixhiu</h3><div class="muted">Gourmet twist on traditional recipes, located by the Grand Park.</div><div style="margin-top:8px;font-size:13px">~2.5 km</div></div></article>
+        <article class="card"><img src="https://source.unsplash.com/800x600/?home-cooked,food" alt="Shije Fshati"><div class="body"><h3>Shije Fshati</h3><div class="muted">Home-style cooking with regional specialties.</div><div style="margin-top:8px;font-size:13px">~1 km</div></div></article>
+        <article class="card"><img src="https://source.unsplash.com/800x600/?cozy,restaurant" alt="Gzona"><div class="body"><h3>Gzona</h3><div class="muted">Cozy ambiance with a focus on traditional slow-cooked dishes.</div><div style="margin-top:8px;font-size:13px">~1 km</div></div></article>
+        <article class="card"><img src="https://source.unsplash.com/800x600/?family-restaurant" alt="Ceni's"><div class="body"><h3>Ceni’s Restaurant</h3><div class="muted">Local dishes with generous portions, family-friendly.</div><div style="margin-top:8px;font-size:13px">~1 km</div></div></article>
+        <article class="card"><img src="https://source.unsplash.com/800x600/?traditional-cuisine" alt="Tradita"><div class="body"><h3>Tradita Shqiptare</h3><div class="muted">Traditional menu in a folkloric setting.</div><div style="margin-top:8px;font-size:13px">~1.5 km</div></div></article>
+        <article class="card"><img src="https://source.unsplash.com/800x600/?castle,restaurant" alt="Ceren Castle"><div class="body"><h3>Ceren (Kalaja e Tiranës)</h3><div class="muted">Fixed menu with slow-cooked meats and pies in a historic castle setting.</div><div style="margin-top:8px;font-size:13px">~300 m</div></div></article>
+        <article class="card"><img src="https://source.unsplash.com/800x600/?grill,meat" alt="Zgara e Tironës"><div class="body"><h3>Zgara e Tironës 2</h3><div class="muted">Affordable grill house specializing in traditional meats and fërgesë.</div><div style="margin-top:8px;font-size:13px">~800 m</div></div></article>
+        <article class="card"><img src="https://source.unsplash.com/800x600/?mountain,restaurant" alt="Sofra e Ariut"><div class="body"><h3>Sofra e Ariut</h3><div class="muted">Traditional & Mediterranean cuisine in a natural hillside location.</div><div style="margin-top:8px;font-size:13px">~3 km</div></div></article>
+        <article class="card"><img src="https://source.unsplash.com/800x600/?street-food,meatballs" alt="Te Met Kodra"><div class="body"><h3>Te Met Kodra</h3><div class="muted">Famous for meatballs in bread; quick, popular, often crowded.</div><div style="margin-top:8px;font-size:13px">~1 km</div></div></article>
+      </div>
+
+      <h3 style="margin-top:14px">Grill & Meat-Focused</h3>
+      <div class="grid">
+        <article class="card"><img src="https://source.unsplash.com/800x600/?steak,grill" alt="Ceren Ismet"><div class="body"><h3>Ceren Ismet Shehu</h3><div class="muted">Albanian & Mediterranean fine dining, specializing in meat and seasonal dishes.</div><div style="margin-top:8px;font-size:13px">~1.5 km</div></div></article>
+        <article class="card"><img src="https://source.unsplash.com/800x600/?rustic,restaurant" alt="Kazerma"><div class="body"><h3>Kazerma e Cerenit</h3><div class="muted">Rustic military-themed venue with a focus on meat grills and stews.</div><div style="margin-top:8px;font-size:13px">~1.5 km</div></div></article>
+        <article class="card"><img src="https://source.unsplash.com/800x600/?meat,restaurant" alt="Kapelete"><div class="body"><h3>Kapelete Restaurant</h3><div class="muted">Elegant meat-focused menu with gourmet flavors.</div><div style="margin-top:8px;font-size:13px">~1 km</div></div></article>
+        <article class="card"><img src="https://source.unsplash.com/800x600/?grill,steakhouse" alt="New York Grill"><div class="body"><h3>New York Grill</h3><div class="muted">American-style grill and steaks.</div><div style="margin-top:8px;font-size:13px">~1 km</div></div></article>
+        <article class="card"><img src="https://source.unsplash.com/800x600/?kebab,meat" alt="Hayal Et"><div class="body"><h3>Hayal Et</h3><div class="muted">Turkish grill house specializing in kebabs and lamb dishes.</div><div style="margin-top:8px;font-size:13px">~1.5 km</div></div></article>
+      </div>
+
+      <h3 style="margin-top:14px">Italian & Pizza</h3>
+      <div class="grid">
+        <article class="card"><img src="https://source.unsplash.com/800x600/?italian-restaurant,pasta" alt="Il Gusto"><div class="body"><h3>Il Gusto Ristorante</h3><div class="muted">Upscale Italian dining with a wide wine selection.</div><div style="margin-top:8px;font-size:13px">~1 km</div></div></article>
+        <article class="card"><img src="https://source.unsplash.com/800x600/?pasta,restaurant" alt="Artigiano"><div class="body"><h3>Artigiano</h3><div class="muted">Fresh pasta and Italian classics in a cozy atmosphere.</div><div style="margin-top:8px;font-size:13px">~1 km</div></div></article>
+        <article class="card"><img src="https://source.unsplash.com/800x600/?romantic,restaurant" alt="Pasta da Pucci"><div class="body"><h3>Pasta da Pucci</h3><div class="muted">Romantic pasta spot with sweet décor.</div><div style="margin-top:8px;font-size:13px">~1 km</div></div></article>
+        <article class="card"><img src="https://source.unsplash.com/800x600/?pasta,modern" alt="Çoko"><div class="body"><h3>Çoko</h3><div class="muted">Chic Italian restaurant with quality pasta and varied menu.</div><div style="margin-top:8px;font-size:13px">~1 km</div></div></article>
+        <article class="card"><img src="https://source.unsplash.com/800x600/?pizza,neapolitan" alt="Pizzarte"><div class="body"><h3>Pizzarte</h3><div class="muted">Artisan pizzeria serving authentic Neapolitan pizzas.</div><div style="margin-top:8px;font-size:13px">~1 km</div></div></article>
+        <article class="card"><img src="https://source.unsplash.com/800x600/?vegetarian,italian" alt="Oxhaket"><div class="body"><h3>Oxhakët</h3><div class="muted">Italian & vegetarian menu in a peaceful setting.</div><div style="margin-top:8px;font-size:13px">~2 km</div></div></article>
+        <article class="card"><img src="https://source.unsplash.com/800x600/?wood-fired,pizza" alt="Golosa"><div class="body"><h3>Golosa</h3><div class="muted">Wood-fired pizzas, salads, seafood.</div><div style="margin-top:8px;font-size:13px">~1 km</div></div></article>
+      </div>
+
+      <h3 style="margin-top:14px">Seafood</h3>
+      <div class="grid">
+        <article class="card"><img src="https://source.unsplash.com/800x600/?seafood,restaurant" alt="Bati"><div class="body"><h3>Bati</h3><div class="muted">Specializes in fresh fish dishes and Mediterranean seafood.</div><div style="margin-top:8px;font-size:13px">~1 km</div></div></article>
+        <article class="card"><img src="https://source.unsplash.com/800x600/?fish,market" alt="Markata e Peshkut"><div class="body"><h3>Markata e Peshkut</h3><div class="muted">Fresh daily catch served in a simple setting.</div><div style="margin-top:8px;font-size:13px">~800 m</div></div></article>
+        <article class="card"><img src="https://source.unsplash.com/800x600/?fine-dining,fish" alt="Blua Fish"><div class="body"><h3>Blua Fish Restaurant</h3><div class="muted">Modern seafood dining with creative plates.</div><div style="margin-top:8px;font-size:13px">~1.5 km</div></div></article>
+        <article class="card"><img src="https://source.unsplash.com/800x600/?fish,restaurant,fresh" alt="Fishop"><div class="body"><h3>Fishop Tirana</h3><div class="muted">Specializes in fresh fish & seafood dishes.</div><div style="margin-top:8px;font-size:13px">~1 km</div></div></article>
+        <article class="card"><img src="https://source.unsplash.com/800x600/?sushi,seafood" alt="Salt"><div class="body"><h3>SALT</h3><div class="muted">Fusion seafood, sushi, and Mediterranean dishes.</div><div style="margin-top:8px;font-size:13px">~1 km</div></div></article>
+      </div>
+
+      <h3 style="margin-top:14px">International & Fusion</h3>
+      <div class="grid">
+        <article class="card"><img src="https://source.unsplash.com/800x600/?indian,restaurant" alt="Chakra"><div class="body"><h3>Chakra Indian Fusion</h3><div class="muted">Modern Indian-Asian fusion with refined plating.</div><div style="margin-top:8px;font-size:13px">~2 km</div></div></article>
+        <article class="card"><img src="https://source.unsplash.com/800x600/?middle-east,food" alt="Arabesque"><div class="body"><h3>Arabesque</h3><div class="muted">Middle Eastern cuisine with falafel, hummus, shish kebab.</div><div style="margin-top:8px;font-size:13px">~1.5 km</div></div></article>
+        <article class="card"><img src="https://source.unsplash.com/800x600/?japanese,sushi" alt="Yamato"><div class="body"><h3>Yamato</h3><div class="muted">Japanese cuisine & sushi; one of Tirana's earliest sushi spots.</div><div style="margin-top:8px;font-size:13px">~1 km</div></div></article>
+        <article class="card"><img src="https://source.unsplash.com/800x600/?japanese,food" alt="Mado"><div class="body"><h3>Mado Fusion</h3><div class="muted">Traditional & innovative Japanese dishes.</div><div style="margin-top:8px;font-size:13px">~1 km</div></div></article>
+        <article class="card"><img src="https://source.unsplash.com/800x600/?vegan,restaurant" alt="Serendipity"><div class="body"><h3>Serendipity</h3><div class="muted">International, Mediterranean & Asian cuisine; vegan options available.</div><div style="margin-top:8px;font-size:13px">~1 km</div></div></article>
+        <article class="card"><img src="https://source.unsplash.com/800x600/?vegan,cafe" alt="Veggies"><div class="body"><h3>Veggies</h3><div class="muted">Small vegan restaurant near the Artificial Lake Park.</div><div style="margin-top:8px;font-size:13px">~2.5 km</div></div></article>
+      </div>
+
+    </section>
+
+    <!-- Bars -->
+    <section id="bars" class="list" style="display:none;margin-top:16px">
+      <div class="section-title"><h2>Bars & Nightlife</h2><span class="small">Grouped by area · distance</span></div>
+
+      <h3 style="margin-top:12px">Rrugica e Salës</h3>
+      <div class="grid">
+        <article class="card"><img src="https://source.unsplash.com/800x600/?cocktail,bar" alt="MUMA"><div class="body"><h3>MUMA</h3><div class="muted">Trendy cocktail bar with a modern vibe and live DJs on weekends.</div><div style="margin-top:8px;font-size:13px">~1 km</div></div></article>
+        <article class="card"><img src="https://source.unsplash.com/800x600/?lounge,bar" alt="Lost"><div class="body"><h3>Lost Tirana</h3><div class="muted">Stylish bar with creative cocktails and a lively atmosphere.</div><div style="margin-top:8px;font-size:13px">~1 km</div></div></article>
+        <article class="card"><img src="https://source.unsplash.com/800x600/?resto-lounge" alt="Senso"><div class="body"><h3>Senso Resto Lounge</h3><div class="muted">Elegant lounge offering cocktails, wine and gourmet bites.</div><div style="margin-top:8px;font-size:13px">~1 km</div></div></article>
+        <article class="card"><img src="https://source.unsplash.com/800x600/?irish,pub" alt="Meduza"><div class="body"><h3>Meduza Irish Pub & Restaurant</h3><div class="muted">Cozy Irish pub with beers on tap and pub-style food.</div><div style="margin-top:8px;font-size:13px">~1 km</div></div></article>
+      </div>
+
+      <h3 style="margin-top:12px">Blloku</h3>
+      <div class="grid">
+        <article class="card"><img src="https://source.unsplash.com/800x600/?whisky,bar" alt="Whisky Bar"><div class="body"><h3>Whisky Bar</h3><div class="muted">Classic spot for whisky lovers with a wide selection of labels.</div><div style="margin-top:8px;font-size:13px">~1.2 km</div></div></article>
+        <article class="card"><img src="https://source.unsplash.com/800x600/?lounge,shisha" alt="Pper Lounge"><div class="body"><h3>Pper Lounge</h3><div class="muted">Chic lounge with cocktails, shisha and lounge music.</div><div style="margin-top:8px;font-size:13px">~1.2 km</div></div></article>
+        <article class="card"><img src="https://source.unsplash.com/800x600/?bar,modern" alt="Mugo"><div class="body"><h3>Mugo Bar</h3><div class="muted">Modern cocktail bar with an international drinks menu.</div><div style="margin-top:8px;font-size:13px">~1.2 km</div></div></article>
+        <article class="card"><img src="https://source.unsplash.com/800x600/?bistro,wine" alt="Charls"><div class="body"><h3>Charl's Bistro</h3><div class="muted">Cozy bistro serving cocktails, wine and light dishes.</div><div style="margin-top:8px;font-size:13px">~1.2 km</div></div></article>
+      </div>
+
+      <h3 style="margin-top:12px">Pedonalja & Other</h3>
+      <div class="grid">
+        <article class="card"><img src="https://source.unsplash.com/800x600/?garden,bar" alt="Millennium Garden"><div class="body"><h3>Millennium Garden</h3><div class="muted">Open-air café-bar with cocktails, snacks and a relaxing setting.</div><div style="margin-top:8px;font-size:13px">~400 m</div></div></article>
+        <article class="card"><img src="https://source.unsplash.com/800x600/?bar,rock" alt="Voodoo"><div class="body"><h3>Voodoo Rock Bar & Pub</h3><div class="muted">Rock-themed bar with live music and beer selection.</div><div style="margin-top:8px;font-size:13px">~900 m</div></div></article>
+        <article class="card"><img src="https://source.unsplash.com/800x600/?bar,vintage" alt="Hemingway"><div class="body"><h3>Hemingway Bar Tirana</h3><div class="muted">Vintage-inspired bar with creative cocktails and a jazz vibe.</div><div style="margin-top:8px;font-size:13px">~500 m</div></div></article>
+        <article class="card"><img src="https://source.unsplash.com/800x600/?bar,unique" alt="Komiteti"><div class="body"><h3>Komiteti Bar Tirana</h3><div class="muted">Museum-style bar with unique raki and cocktail infusions.</div><div style="margin-top:8px;font-size:13px">~500 m</div></div></article>
+      </div>
+
+    </section>
+
+    <!-- Cafes -->
+    <section id="cafes" class="list" style="display:none;margin-top:16px">
+      <div class="section-title"><h2>Cafés & Creative Spots</h2><span class="small">Short info · walking distance</span></div>
+      <div class="grid" style="margin-top:8px">
+        <article class="card"><img src="https://source.unsplash.com/800x600/?coffee,shop" alt="Mulliri"><div class="body"><h3>Mulliri i Vjetër</h3><div class="muted">Iconic Albanian café with a quiet atmosphere and quality coffee.</div><div style="margin-top:8px;font-size:13px">4–5 min walk</div></div></article>
+        <article class="card"><img src="https://source.unsplash.com/800x600/?coffee,laptop" alt="Sophie"><div class="body"><h3>Sophie Coffee</h3><div class="muted">Modern café, ideal for working with a laptop, serving fresh pastries.</div><div style="margin-top:8px;font-size:13px">6–7 min walk</div></div></article>
+        <article class="card"><img src="https://source.unsplash.com/800x600/?bakery,dessert" alt="Le Bon"><div class="body"><h3>Le Bon</h3><div class="muted">Elegant café known for coffee and artisanal desserts.</div><div style="margin-top:8px;font-size:13px">~300 m</div></div></article>
+        <article class="card"><img src="https://source.unsplash.com/800x600/?cafe,outdoor" alt="Mon Cheri"><div class="body"><h3>Mon Chéri</h3><div class="muted">Very popular spot with pleasant décor, indoor and outdoor seating.</div><div style="margin-top:8px;font-size:13px">~270 m</div></div></article>
+        <article class="card"><img src="https://source.unsplash.com/800x600/?cafe,classic" alt="Grand Cafe"><div class="body"><h3>Grand Cafe</h3><div class="muted">Perfect for a quick coffee break, located very close.</div><div style="margin-top:8px;font-size:13px">~109 m</div></div></article>
+        <article class="card"><img src="https://source.unsplash.com/800x600/?trendy,cafe" alt="Bondi"><div class="body"><h3>Bondi Cafe</h3><div class="muted">New, trendy café popular among young people.</div><div style="margin-top:8px;font-size:13px">~318 m</div></div></article>
+        <article class="card"><img src="https://source.unsplash.com/800x600/?romantic,cafe" alt="Rose"><div class="body"><h3>Rose</h3><div class="muted">Romantic décor, ideal for quiet afternoons.</div><div style="margin-top:8px;font-size:13px">~262 m</div></div></article>
+        <article class="card"><img src="https://source.unsplash.com/800x600/?modern,cafe" alt="Sense Bar"><div class="body"><h3>Sense Bar</h3><div class="muted">Urban and modern vibe; also serves cocktails.</div><div style="margin-top:8px;font-size:13px">~269 m</div></div></article>
+        <article class="card"><img src="https://source.unsplash.com/800x600/?italian,coffee" alt="Casa Mokador"><div class="body"><h3>Casa Mokador 2</h3><div class="muted">Historic café with traditional Italian coffee.</div><div style="margin-top:8px;font-size:13px">7–8 min walk</div></div></article>
+        <article class="card"><img src="https://source.unsplash.com/800x600/?boutique,hotel,coffee" alt="Arte"><div class="body"><h3>Arte Boutique Hotel</h3><div class="muted">Boutique hotel café with stylish ambiance and premium coffee.</div><div style="margin-top:8px;font-size:13px">~250 m</div></div></article>
+        <article class="card"><img src="https://source.unsplash.com/800x600/?rooftop,coffee" alt="Sky Tower"><div class="body"><h3>Sky Tower</h3><div class="muted">Rooftop café-bar with panoramic city views.</div><div style="margin-top:8px;font-size:13px">~1 km</div></div></article>
+      </div>
+    </section>
+
+    <!-- Delivery -->
+    <section id="delivery" class="list" style="display:none;margin-top:16px">
+      <div class="section-title"><h2>Delivery & Takeaway</h2><span class="small">Contacts & Instagram where available</span></div>
+      <div style="margin-top:10px">
+        <div class="card" style="display:block;padding:12px;margin-bottom:10px">
+          <h3>Capitol Meat & Chicken</h3>
+          <div class="muted">Instagram: @capitol_meat · Phone: +355 69 6002500</div>
+        </div>
+        <div class="card" style="display:block;padding:12px;margin-bottom:10px">
+          <h3>Royal Fish Chicken</h3>
+          <div class="muted">Instagram: @royalfishchicken · Phone: +355 69 3131331</div>
+        </div>
+        <div class="card" style="display:block;padding:12px;margin-bottom:10px">
+          <h3>Amo Sushi Albania</h3>
+          <div class="muted">Instagram: @amosushi.albania · Phone: +355 69 7088688</div>
+        </div>
+        <div class="card" style="display:block;padding:12px;margin-bottom:10px">
+          <h3>Fish 'N Chips</h3>
+          <div class="muted">Instagram: @fishnchipsal · Phone: +355 69 6661000</div>
+        </div>
+        <div class="card" style="display:block;padding:12px;margin-bottom:10px">
+          <h3>Pastaria</h3>
+          <div class="muted">Instagram: @pastaria_tirana · Phone: +355 69 3794343</div>
+        </div>
+        <div class="card" style="display:block;padding:12px;margin-bottom:10px">
+          <h3>Mr Chicken</h3>
+          <div class="muted">Instagram: @mr.chicken.al · Phone: +355 69 2570790</div>
+        </div>
+        <div class="card" style="display:block;padding:12px;margin-bottom:10px">
+          <h3>Proper Pizza</h3>
+          <div class="muted">Instagram: @properpizza · Phone: +355 69 7778888</div>
+        </div>
+        <div class="card" style="display:block;padding:12px;margin-bottom:10px">
+          <h3>Burger King</h3>
+          <div class="muted">Instagram: @burgerkingal</div>
+        </div>
+        <div class="card" style="display:block;padding:12px;margin-bottom:10px">
+          <h3>Delibros</h3>
+          <div class="muted">Instagram: @delibrosrestaurant · Phone: +355 67 7544444</div>
+        </div>
+        <div class="card" style="display:block;padding:12px;margin-bottom:10px">
+          <h3>Go Fish Catering</h3>
+          <div class="muted">Instagram: @gofish.tirana · Phone: +355 68 3259999</div>
+        </div>
+        <div class="card" style="display:block;padding:12px;margin-bottom:10px">
+          <h3>Esenca Catering</h3>
+          <div class="muted">Instagram: @restorant.piceri.esenca2 · Phone: +355 69 2051744</div>
+        </div>
+        <div class="card" style="display:block;padding:12px;margin-bottom:10px">
+          <h3>Opa - Greek Street Food</h3>
+          <div class="muted">Instagram: @opa.com.al · Phone: +04 452 5555</div>
+        </div>
+        <div class="card" style="display:block;padding:12px;margin-bottom:10px">
+          <h3>Wolt</h3>
+          <div class="muted">Delivery app available in Tirana.</div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:center">
+        <div>
+          <small>Want this live? Host the file on GitHub Pages or Netlify and I can generate a QR code that opens it instantly.</small>
+        </div>
+      </div>
+    </footer>
+
+  </main>
+
+  <script>
+    // section toggle
+    document.querySelectorAll('.chip').forEach(c => c.addEventListener('click', e => {
+      document.querySelectorAll('.chip').forEach(x=>x.classList.remove('active'));
+      e.currentTarget.classList.add('active');
+      const section = e.currentTarget.dataset.section;
+      document.querySelectorAll('main .list').forEach(s=>s.style.display='none');
+      const el = document.getElementById(section);
+      if(el) el.style.display='block';
+      window.scrollTo({top:0,behavior:'smooth'});
+    }));
+
+    // simple search
+    const cards = Array.from(document.querySelectorAll('.card'));
+    document.getElementById('search').addEventListener('input', function(){
+      const q = this.value.trim().toLowerCase();
+      if(!q){ cards.forEach(c=>c.style.display='block'); return }
+      cards.forEach(c=>{
+        const txt = c.innerText.toLowerCase();
+        c.style.display = txt.includes(q) ? 'block' : 'none';
+      })
+    });
+  </script>
+</body>
+</html>
